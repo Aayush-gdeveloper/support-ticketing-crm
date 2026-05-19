@@ -6,7 +6,7 @@ This project was developed as part of an **AI + Tech Internship Assessment** and
 
 ## 🔗 Live Demo
 
-(Add your deployed Apps Script URL here)
+https://script.google.com/macros/s/AKfycbypW1p-HGCpnQuY0huvJJi2XcQOmC3hYucpfnxX_Jnm3DUFHymy70YzREHpJo0h12fEhQ/exec
 
 ---
 
@@ -67,7 +67,8 @@ This project was developed as part of an **AI + Tech Internship Assessment** and
 
 ## 📸 Screenshots
 
-(Add screenshots here)
+<img width="1918" height="990" alt="image" src="https://github.com/user-attachments/assets/c1edb648-e53a-4dc1-9250-029500a0293c" />
+
 
 ---
 
