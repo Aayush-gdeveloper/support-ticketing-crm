@@ -69,6 +69,9 @@ https://script.google.com/macros/s/AKfycbypW1p-HGCpnQuY0huvJJi2XcQOmC3hYucpfnxX_
 
 <img width="1918" height="990" alt="image" src="https://github.com/user-attachments/assets/c1edb648-e53a-4dc1-9250-029500a0293c" />
 
+<img width="1919" height="994" alt="image" src="https://github.com/user-attachments/assets/451f96ff-3731-4b88-9b33-8414d7c7d3bd" />
+
+<img width="1914" height="987" alt="image" src="https://github.com/user-attachments/assets/4d8672c1-e06d-4d4a-93e0-9a46a71f8d14" />
 
 ---
 
@@ -82,9 +85,9 @@ Deployed using **Google Apps Script Web App Deployment**.
 
 **Aayush Borkar**
 
-GitHub: (Add your GitHub profile)
+GitHub: (https://github.com/Aayush-gdeveloper/aayushborkar)
 
-LinkedIn: (Add your LinkedIn profile)
+LinkedIn: (www.linkedin.com/in/aayush-borkar-6a461a320)
 
 ---
 
